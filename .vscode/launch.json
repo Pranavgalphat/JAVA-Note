@@ -1,0 +1,175 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Anagram_16",
+            "request": "launch",
+            "mainClass": "Strings_10.Anagram_16",
+            "projectName": "pranavjava_b5d9aa7"
+        },
+        {
+            "type": "java",
+            "name": "missingEle",
+            "request": "launch",
+            "mainClass": "arrays.missingEle",
+            "projectName": "pranavjava_b5d9aa7"
+        },
+        {
+            "type": "java",
+            "name": "max",
+            "request": "launch",
+            "mainClass": "arrays.max",
+            "projectName": "pranavjava_b5d9aa7"
+        },
+        {
+            "type": "java",
+            "name": "AddingOne",
+            "request": "launch",
+            "mainClass": "arrays.AddingOne",
+            "projectName": "pranavjava_b5d9aa7"
+        },
+        {
+            "type": "java",
+            "name": "maxofthreebuiltin",
+            "request": "launch",
+            "mainClass": "methods.maxofthreebuiltin",
+            "projectName": "pranavjava_ccc45018"
+        },
+        {
+            "type": "java",
+            "name": "factorial",
+            "request": "launch",
+            "mainClass": "methods.factorial",
+            "projectName": "pranavjava_ccc45018"
+        },
+        {
+            "type": "java",
+            "name": "arguments",
+            "request": "launch",
+            "mainClass": "methods.arguments",
+            "projectName": "pranavjava_ccc45018"
+        },
+        {
+            "type": "java",
+            "name": "Studentcode",
+            "request": "launch",
+            "mainClass": "ifelse.Studentcode",
+            "projectName": "pranavjava_ccc45018"
+        },
+        {
+            "type": "java",
+            "name": "areaofrectangle",
+            "request": "launch",
+            "mainClass": "ifelse.areaofrectangle",
+            "projectName": "pranavjava_ccc45018"
+        },
+        {
+            "type": "java",
+            "name": "Current File",
+            "request": "launch",
+            "mainClass": "${file}"
+        },
+        {
+            "type": "java",
+            "name": "Demo",
+            "request": "launch",
+            "mainClass": "Demo",
+            "projectName": "pranavjava_ccc45018"
+        },
+        {
+            "type": "java",
+            "name": "Areaofcircle",
+            "request": "launch",
+            "mainClass": "basic_java.Areaofcircle",
+            "projectName": "pranavjava_ccc45018"
+        },
+        {
+            "type": "java",
+            "name": "Areaofcirclebyuserinput",
+            "request": "launch",
+            "mainClass": "basic_java.Areaofcirclebyuserinput",
+            "projectName": "pranavjava_ccc45018"
+        },
+        {
+            "type": "java",
+            "name": "Totalsurfaceareaofcuboid",
+            "request": "launch",
+            "mainClass": "basic_java.Totalsurfaceareaofcuboid",
+            "projectName": "pranavjava_ccc45018"
+        },
+        {
+            "type": "java",
+            "name": "arithemeticoperation",
+            "request": "launch",
+            "mainClass": "basic_java.arithemeticoperation",
+            "projectName": "pranavjava_ccc45018"
+        },
+        {
+            "type": "java",
+            "name": "helloworld",
+            "request": "launch",
+            "mainClass": "basic_java.helloworld",
+            "projectName": "pranavjava_ccc45018"
+        },
+        {
+            "type": "java",
+            "name": "printingnumber",
+            "request": "launch",
+            "mainClass": "basic_java.printingnumber",
+            "projectName": "pranavjava_ccc45018"
+        },
+        {
+            "type": "java",
+            "name": "squareofanumber",
+            "request": "launch",
+            "mainClass": "basic_java.squareofanumber",
+            "projectName": "pranavjava_ccc45018"
+        },
+        {
+            "type": "java",
+            "name": "variablesBasics",
+            "request": "launch",
+            "mainClass": "basic_java.variablesBasics",
+            "projectName": "pranavjava_ccc45018"
+        },
+        {
+            "type": "java",
+            "name": "volumeofsphere",
+            "request": "launch",
+            "mainClass": "basic_java.volumeofsphere",
+            "projectName": "pranavjava_ccc45018"
+        },
+        {
+            "type": "java",
+            "name": "absolutevalue",
+            "request": "launch",
+            "mainClass": "ifelse.absolutevalue",
+            "projectName": "pranavjava_ccc45018"
+        },
+        {
+            "type": "java",
+            "name": "divisibleby5ornot",
+            "request": "launch",
+            "mainClass": "ifelse.divisibleby5ornot",
+            "projectName": "pranavjava_ccc45018"
+        },
+        {
+            "type": "java",
+            "name": "oddandeven",
+            "request": "launch",
+            "mainClass": "ifelse.oddandeven",
+            "projectName": "pranavjava_ccc45018"
+        },
+        {
+            "type": "java",
+            "name": "sum",
+            "request": "launch",
+            "mainClass": "sum",
+            "projectName": "pranavjava_ccc45018"
+        }
+    ]
+}
